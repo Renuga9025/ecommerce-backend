@@ -19,7 +19,7 @@ const app=express();
   //  res.send('Default page Requested');
 //})
 app.use(express.json());
-app.get('/api/product',async(req,res)=>{
+app.get('/api/products',async(req,res)=>{
     try{
         const products=await Product.find()
         return res.json({products});
